@@ -21,5 +21,13 @@ Welcome to the tensorflow wiki!
 
 ## 딥러닝
 - AI > ML > DL
-  - Representaion Learning : 표현의 학습
+  - Representaion Learning : 표현형 학습
+- 특징
+  - 표현형 학습
+    - 특징(feature)을 계층적(hierarchically)으로 자동학습
+- 최근 딥러닝이 각광받게 된 이유
+  - BigData 가 확보되었기 때문에
+  - GPU(Graphic Precessing Unit)
+  - 각종 알고리즘의 진보
+
 
