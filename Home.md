@@ -113,6 +113,20 @@ tar zxvf sk.tgz
 - fake data 를 넣어주는 기법임
 - 예) 1개 이미지를 가지고 뒤집고, 색감 변경 등을 해주는 방법
 
+## Early Stopping
+- 학습을 반복하다 보면 Training Error 가 계속 줄게 되는데, 반대로 Test Error 는 올라가게 된다
+- 즉, 모델복잡도가 올라가면서 Overfitting 되는 것이다.
+- Training Error 와 Test Error 를 둘다 모니터링하다가 Validation Error 가 갑자기 증가하는 지점에 Model 학습을 멈춤
+- 굉장히 일반적인 기법이고 쉽게 적용가능한 기법이다
+- 다른 기법과 동시에 사용가능하며, 학습시간까지 감소시킬수 있다
+
+## Early Stopping 과 Weight Decay
+- 이 2개는 매우 밀접한 관계가 있다
+- Weight Decay = L2 Norm
+- L2 Norm 을 적용한 거나 Early Stopping 한거나 결과가 굉장히 같을 수 있다
+
+## Parameter Tyning and Prarameter Sharing
+- 
 
 
 
@@ -132,7 +146,7 @@ tar zxvf sk.tgz
 
 ## 모르겠는 단어
 - bais : http://bywords.tistory.com/entry/번역-유치원생도-이해할-수-있는-biasvariance-tradeoff
-- epoch
+- epoch : 데이터가 너무 큰 경우 minibatch 나누는데 하다보면 다 읽는데 그때 1 epoch 이라고 한다.
 - activation function : 활성함수라고도 하며, 일반적으로 학습시키는 함수 f 를 가르킴
 - sigmoid
 - rectifier(ReLU)
