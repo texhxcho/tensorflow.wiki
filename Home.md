@@ -30,7 +30,53 @@ Welcome to the tensorflow wiki!
   - GPU(Graphic Precessing Unit)
   - 각종 알고리즘의 진보
 
+## Neural Network
+- Universal Approximators
+
+## Deep Learning
+- 와인비유 : layer 가 많으면 신호전달이 않되서 학습이 않된다
+  단순하게 바로 옆에쪽에 전달-전달 하면 된다
+
+## Learning Paradigms
+- classificatin 남자/여자, 개/고양히 구분
+- regression 오늘 내일 주식 예측
+- 강화학습 : 게임 등
+
+## Error
+- 문제 정답과 output 사이 차이를 줄어갸는 것
+- point 로 계산하고 평균을 냄
+- Two type of error
+  - training error
+  - test error(out of sample error 와 유사)
+
+## Noise
+
+## Feasibility of Learning
+- Eout(g) == Ein(g)
+- generalization, Approximation
+- 오버피팅이 되면 모델을 단순화
+- 과적합되서 잘 예측이 않되면 모델
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## 모르겠는 단어
 - bais
 - epoch
-- 
+- activation
+- sigmoid
+- rectifier(ReLU)
