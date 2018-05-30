@@ -82,7 +82,15 @@ tar zxvf sk.tgz
 ## Optimaization
 - loss function 을 최소화할 Variable 을 찾는 것
 
- 
+## One-hot Labels
+- 0~9 사이의 값중 한개를 1로 표시
+
+## Softmax Classification
+- 이 벡터에다가 각각 exponetial 을 씌운후 exponetial 합으로 나눠준다, 즉 전체합이 1로 되도록, 확률형태로 나타낸다
+
+
+
+## MNIST 실습
 
 
 
