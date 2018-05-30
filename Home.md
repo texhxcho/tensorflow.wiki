@@ -94,6 +94,29 @@ tar zxvf sk.tgz
 
 ## MNIST 실습
 
+## Reqularization for Deep Learning
+- 정의
+  - training data 가 아니라 실제 test data 결과를 잘 맞추게 하자
+  - 머신러닝 Model 에 변형을 가한다.
+  - training error 가 높아질수 있다.
+  - 학습시 overfitting : 모델이 너무 복잡해서 일반화가 않되는 경우 발생, 즉 test 실측 데이터(않본데이터)가 잘 않맞음
+- Parameter Norm Penalties
+  - model capacity : 모델이 얼마나 복잡한 일을 할수 있나?, 모델의 복잡도를 나타냄
+  - loss 함수(Training Error)에 Weight 가 너무 커지는 것 막자
+  - 알파 * 오메가(세타) 를 더함, L1 은 ||W||, L2 Norm 은 1/2||W||^2
+  - 7차원 등의 복잡한 모델자체가 단순화 되는 효과가 있다
+  - 생각보다 L1 Norm 이 많이 쓰이는데, feature selection 이 쉬워진다
+  - L2 Norm 의 경우 feature 값이 0.001 이런게 있기 때문에 반면 L1 Norm 보다는 feature selection 이 어렵다
+
+## Dataset Augmentation
+- 머신러닝 좋게 하려면 않본 데이터를 없게 만드는 건데, 즉 최대한 많이 보면 성능이 좋아진다
+- fake data 를 넣어주는 기법임
+- 예) 1개 이미지를 가지고 뒤집고, 색감 변경 등을 해주는 방법
+
+
+
+
+
 
 
 
