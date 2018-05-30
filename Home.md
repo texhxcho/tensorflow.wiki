@@ -30,4 +30,7 @@ Welcome to the tensorflow wiki!
   - GPU(Graphic Precessing Unit)
   - 각종 알고리즘의 진보
 
-
+## 모르겠는 단어
+- bais
+- epoch
+- 
