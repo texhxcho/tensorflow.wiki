@@ -78,7 +78,11 @@ tar zxvf sk.tgz
 
 ## 실습
 - anaconda 로 jupyter 실행
-- 
+
+## Optimaization
+- loss function 을 최소화할 Variable 을 찾는 것
+
+ 
 
 
 
