@@ -55,7 +55,7 @@ Welcome to the tensorflow wiki!
 - Eout(g) == Ein(g)
 - generalization, Approximation
 - 오버피팅이 되면 모델을 단순화
-- 과적합되서 잘 예측이 않되면 모델
+- 과적합되서 잘 예측이 않되면 모델을 좀더 복잡하게 하거나 옵티마이저를 바꿔야 한다
 
 
 
