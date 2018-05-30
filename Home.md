@@ -157,7 +157,24 @@ tar zxvf sk.tgz
 - 경진대회 우승하는 건 ensenble 을 잘하는 것으로 나온다 ex) Random forest
 
 ## Dropout
-- 
+- Base Network 기본 노드에서 0.5 확률로 node 를 제거해 나감, 그리고 그 각각을 하나의 모델로 보고 이 모든 조합을 모델로 보고 그 결과를 앙상블함
+- 이러면 문제점이 뭘까? 경우수가 너무 많아 진다
+- underlying 해서 몇몇 모델은 제거해서 효율화함
+- 구현은 간단함 : drop hyperparameter 0.5 의 확률로 제거한걸 학습함, 단 중요한게 Weight 들은 sharing 된다
+- 제거했음에도 불구하고 좀더 좋은 feature 들을 뽑아내게 되서 좀더 더 잘 예측하게 되는 효과가 있다
+- training 시점에 Random 한 mask 를 씌워서 여러개 모델을 만들게 되는데 test 시점에서는 drop 을 않한다
+- 주의점 : test time (predict)에서는 모든 neural 이 active 하기 때문에 p 를 곱해줘서 기대값을 맞춰 준다
+- Inverted Dropout 은 training 할때 먼저 p 로 나눠준다
+
+## Adversarial
+- 모델을 robust 하게 하는 방식, 즉 너무 sensitive 하지 않게 만든다
+- 원래 이미지에다 0.007 노이즈를 곱하면 ....
+- 사람은 거의 구분 않되지만 이 neural network 은 ....
+
+## Transfer Training
+- 데이터가 너무 적을때
+- ImageNet 에 굉장히 많은 데이터로 학습시킨후, 내가 가진 적은 데이터로 마지막 Layer 만 추가시키는 방식
+
 
 
 
