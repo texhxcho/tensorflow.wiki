@@ -33,6 +33,14 @@ Welcome to the tensorflow wiki!
 ## Neural Network
 - Universal Approximators
 
+## 실습
+- jupytor > termimal 에서 아래 실행
+~~~
+cd /mnt/elice
+wget http:/data.snu.ac.kr/class/sk.tgz
+tar zxvf sk.tgz
+~~~
+
 ## Deep Learning
 - 와인비유 : layer 가 많으면 신호전달이 않되서 학습이 않된다
   단순하게 바로 옆에쪽에 전달-전달 하면 된다
