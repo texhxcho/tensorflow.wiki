@@ -73,8 +73,12 @@ tar zxvf sk.tgz
   - loss function 을 정의하면 연산의 순서를 그래프로 노드화 한 것으라고 보면됨 : 이 Tensor 가 Flow 되는 것
   - forward propagation : input 값을 compute 하는 function
   - backward propagation : 학습하고자 하는 것의 gradient 를 구하는 것
+- placeholder : graph 에 값을 넣어주는 통로
+- Variables : 학습할 파라미터
 
-##
+## 실습
+- anaconda 로 jupyter 실행
+- 
 
 
 
