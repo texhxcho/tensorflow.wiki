@@ -110,6 +110,6 @@ tar zxvf sk.tgz
 ## 모르겠는 단어
 - bais : http://bywords.tistory.com/entry/번역-유치원생도-이해할-수-있는-biasvariance-tradeoff
 - epoch
-- activation
+- activation function : 활성함수라고도 하며, 일반적으로 학습시키는 함수 f 를 가르킴
 - sigmoid
 - rectifier(ReLU)
