@@ -88,7 +88,7 @@ tar zxvf sk.tgz
 ## Softmax Classification
 - 이 벡터에다가 각각 exponetial 을 씌운후 exponetial 합으로 나눠준다, 즉 전체합이 1로 되도록, 확률형태로 나타낸다
 
-## Cross Entrof
+## Cross Entropy
 - log probability 를 maximize 한다, - log P 를 minimize 한다
 
 
@@ -108,7 +108,7 @@ tar zxvf sk.tgz
 
 
 ## 모르겠는 단어
-- bais
+- bais : http://bywords.tistory.com/entry/번역-유치원생도-이해할-수-있는-biasvariance-tradeoff
 - epoch
 - activation
 - sigmoid
