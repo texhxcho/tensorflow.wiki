@@ -65,9 +65,16 @@ tar zxvf sk.tgz
 - 오버피팅이 되면 모델을 단순화
 - 과적합되서 잘 예측이 않되면 모델을 좀더 복잡하게 하거나 옵티마이저를 바꿔야 한다
 
+## Deep Feed Forward Neural Network
 
+## TensorFlow
+- Data 단위 : tensor -> 다차원 배열
+- Computational Graph
+  - loss function 을 정의하면 연산의 순서를 그래프로 노드화 한 것으라고 보면됨 : 이 Tensor 가 Flow 되는 것
+  - forward propagation : input 값을 compute 하는 function
+  - backward propagation : 학습하고자 하는 것의 gradient 를 구하는 것
 
-
+##
 
 
 
