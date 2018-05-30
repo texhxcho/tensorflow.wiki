@@ -88,6 +88,8 @@ tar zxvf sk.tgz
 ## Softmax Classification
 - 이 벡터에다가 각각 exponetial 을 씌운후 exponetial 합으로 나눠준다, 즉 전체합이 1로 되도록, 확률형태로 나타낸다
 
+## Cross Entrof
+- log probability 를 maximize 한다, - log P 를 minimize 한다
 
 
 ## MNIST 실습
