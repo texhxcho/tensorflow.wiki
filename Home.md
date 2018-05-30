@@ -126,6 +126,37 @@ tar zxvf sk.tgz
 - L2 Norm 을 적용한 거나 Early Stopping 한거나 결과가 굉장히 같을 수 있다
 
 ## Parameter Tyning and Prarameter Sharing
+- 어떤 도메인 날리지가 풍부한 경우, 2개 parameter 는 동일하게 변해야 정상이라고 판단되는 경우
+  - 2개의 (param1 - param2)^2 을 최소화
+- CNN 에서는 w1, w2, w3 가 동일한 걸 사용하는 특징이 있다
+  - Ex) 사진을 약간 돌린 경우
+  - 어느 위치의 Weight Vector 가 있다면 그걸 다른쪽에서도 동일하게 사용하면 feature 를 쉽게 찾을수 있다
+  - 이럴때 장점도 많다. 학습시간도 줄고 메모리 사용도 줄고 ... 등등등
+
+## Sparse Representations
+- Neural Network 의 장점이 feature 를 자동으로 뽑아내는 것인데, feature 자체를 sparse 함으로써 feature 를 줄이는 방식
+- hidden layer 의 L1 Norm 이다 -> 그 Vector 의 Node 가 0 이 되면서 sparse 하게 되면서 해석도 쉬워진다
+
+## Bagging
+- bootstrap aggregating : 여러모델을 합치는 기법
+- 아이디어는 뭐냐면? 여러 모델을 각각 만든다음 각각 모델을 실행한 다음 많은 모델이 실행한 결과를 내보내는 방식(앙상블)
+- Layer 수를 다르게 한다거나 Node 수를 다르게 한다거나 등등
+- 그럼 average 하면 잘되냐? 궁금
+  - 모델의 경우 잘하는 부분이 있고 못하는 부분이 있는데, 못하는 부분이 상쇄가 되는 현상이 있다
+- ensemble predictor 를 어떻게 만드냐면?
+  - 수식이라 어렵버 ㅜㅜ
+- 이미지 100장이 있으면 랜덤하게 이미지를 100장 뽑고(중복될수 있다) 이걸 k 개 모델을 만든다
+- 어떤 데이터는 누락될수도 있고 어떤 데이터셋은 중복될수도 있다
+- 도대체 왜하냐?
+  - 9, 6, 8 이미지의 경우 위에 동그라미가 있다고 8 이라고 할수 있나? 9 도 위에 있는데~ 그럼 아래 동그라미가 있다고 8 이라고 할수 있나? 6도 있는데
+  - 즉 각각의 모델이 잘하는 부분이 더 효과를 보는 방식임
+
+## More on Model Averaging
+- minibatch 를 어떻게 짜르느냐
+- hyperparamiter
+- 경진대회 우승하는 건 ensenble 을 잘하는 것으로 나온다 ex) Random forest
+
+## Dropout
 - 
 
 
@@ -148,5 +179,6 @@ tar zxvf sk.tgz
 - bais : http://bywords.tistory.com/entry/번역-유치원생도-이해할-수-있는-biasvariance-tradeoff
 - epoch : 데이터가 너무 큰 경우 minibatch 나누는데 하다보면 다 읽는데 그때 1 epoch 이라고 한다.
 - activation function : 활성함수라고도 하며, 일반적으로 학습시키는 함수 f 를 가르킴
+- covariance
 - sigmoid
 - rectifier(ReLU)
