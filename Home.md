@@ -37,7 +37,7 @@ Welcome to the tensorflow wiki!
 - jupytor > termimal 에서 아래 실행
 ~~~
 cd /mnt/elice
-wget http:/data.snu.ac.kr/class/sk.tgz
+wget http://data.snu.ac.kr/class/sk.tgz
 tar zxvf sk.tgz
 ~~~
 
