@@ -184,13 +184,18 @@ tar zxvf sk.tgz
 ## CNN
 - Convolution Neural Network
 - 사실 Convolution 이 아니고 co-relation(관련성) 이다
-- 
+- filter 만들때 stretch 한다(뭉개버린다)
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:Max_pooling.png)
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:RoI_pooling_animated.gif)
-- Convolution Layere
+- Convolution Layer
   - Width X Height X Depth (RGB 라 보통 3을 사용)
 
 * ReLU : 불확실성을 제거해서 Decision Making 함, 작으면 0 으로하고 아니면 확 키워서 feature 를 뽑아낸다
+
+- Zero pad 기법 : 바깥쪽에 하나씩 만들어 사이즈를 유지하는 기법
+  - 원래 이미지가 noise 하게 되는 단점이 있다
+
+
 
 
 
