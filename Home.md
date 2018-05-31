@@ -221,3 +221,4 @@ tar zxvf sk.tgz
 - covariance
 - sigmoid
 - rectifier(ReLU)
+- Pool
