@@ -303,7 +303,13 @@ tar zxvf sk.tgz
 - 평균으로 빼고 표준편차로 나눠주고 이 값을 감마 + 베타를 더한 값으로 출력한다
 
 ## Supervised Pretraining
-- 
+- Greedy Supervised Learning : Layer 를 하나씩 쌓아나가는 기법
+
+## Design Models to Aid Optimization
+- 최적화보다 Model 을 잘만들어야 한다
+- Network Architecture 를 쓰면서 Neural Network 가 성능이 좋아진것처럼 모델을 잘 만드는게 중요하다
+
+
 
 
 
