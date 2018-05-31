@@ -198,7 +198,27 @@ tar zxvf sk.tgz
 - 1 X 1 Convolution : Width X Height 가 모두 1인 것, Depth 를 줄이는 목적으로 사용
   - 예) 56 X 56 X 64 인 경우 1 X 1 X 64 Filter 를 사용함
 - Conv | ReLU | Pool | ~~ 반복 ~~ | Fully Connected Layer 로 구성됨
-
+- AlexNet > ZKNet > VGG > GoogleNet
+  - 2012년 > 2013년 > 2014년
+- VGGNet
+  - 3 X 3 Conv stride 1, pad 1
+  - 3 X 3 vs 7 X 7 ?
+     - 작은것을 여러개 쓰는게 낫다
+- GoogleNet
+  - 깊이를 늘리되 파라미터를 어떻게 줄일까?
+  - Efficient 'Inception' module
+  - 'Inception' module
+    - Naive Inception module
+      - parallel filter 를 적용
+      - 문제점
+        - depth 가 너무 깊어져
+      - 그래서 1 X 1 Conv 를 적용해서 demension reduction 함
+  - module 은 같지만 Weight 값은 모두 다르다
+- ResNet
+  - Residual : 남는것
+  - Very deep : 152 layer
+  - deep 했을때 죽을때 문제인데(미분하면 0 이 되는 것)
+  - 들어온 것에서 X 를 뺀것을 학습한답
 
 
 
