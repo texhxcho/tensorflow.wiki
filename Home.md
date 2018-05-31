@@ -185,8 +185,8 @@ tar zxvf sk.tgz
 - Convolution Neural Network
 - 사실 Convolution 이 아니고 co-relation(관련성) 이다
 - 
-[CNN](https://en.wikipedia.org/wiki/File:Max_pooling.png)
-[CNN](https://en.wikipedia.org/wiki/File:RoI_pooling_animated.gif)
+[CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:Max_pooling.png)
+[CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:RoI_pooling_animated.gif)
 
 
 
