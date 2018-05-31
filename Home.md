@@ -242,6 +242,26 @@ tar zxvf sk.tgz
 ## optimization
 - 최적의 Weight 를 찾는 방법
 - 일반적인 경우와 머신러닝의 최적화는 약간 다르다 : cost function minimize 가 다가 아니다
+- loss function 이 미분 불가능한 경우가 있을수 있으므로
+
+### local minimization
+- 주변에서 제일 작은 loss 값을 local minimun 이라고 한다
+- global minimun 을 찾는다는 보장이 없다
+
+### optimization 기법
+- gradient decent 기본개념
+  - x` 가 양수이면 x를 감소시키고
+  - x` 가 음수이면 x를 증가시켜 기울기를 감소시킨다
+
+## Algorithms for Optimization
+
+### Stochastic Gradient Decent
+- 일반적인 Gradient Decent 에서 임의의 몇개만 추려서 Weight 를 업데이트 한다
+- 덜 정확하다는 단점이 있지만 성능이 좋아서 최종적으로 결과에 더 빨리 수렴하게 된다
+- θ <- θ - εg
+* ε : 엡실론 - mini batch, hyperparameter
+
+
 
 
 
