@@ -260,10 +260,43 @@ tar zxvf sk.tgz
 - 덜 정확하다는 단점이 있지만 성능이 좋아서 최종적으로 결과에 더 빨리 수렴하게 된다
 - θ <- θ - εg
 * ε : 엡실론 - mini batch, hyperparameter
-- 타원형인 경우 SGD 가 늦게 수렴하는 단점이 있다(지그제그가 심하다)
+- 타원형(Poor Conditioning)인 경우 SGD 가 늦게 수렴하는 단점이 있다(지그제그가 심하다)
+- 그리고 Saddle point(미분값이 0 이므로) 에서 멈추는 단점이 있다.
+* Saddle point : min 도 아니고 max 도 아닌 점
 
+### SGD + Momentum(가속도:움직이던 속도)
+- Saddle point 와 Local Minima 를 피하기 위해서 사용됨
 
+### Nesterov Momentum
+- Velocity
 
+### AdaGrad
+- Learning rate 를 미분하면서 이동하는데, 이 값이 작아지면 Learning rate 도 낮추자는 아이디어
+
+### RMSProp
+- 현재의 Weight 에 .. ?????
+
+### Adam
+- Momentum + AdaGrad 합친것
+- 일반적으로 잘된다
+
+### Learning Rate
+- 너무 작다면, 시간이 지날수록 천천히 W 를 수렴하게되고
+- 너무 크면, 결과가 잘못 나올수 도 있다
+- 휴리스틱(자주사용되는..)
+  - exponentiol decay
+
+## Second Order Optimization
+- BFGS
+- LBFGS : full batch
+
+## Data Processing
+- 보통 zoro centering 을 해준다
+- 평균을 구해서 평균을 0 으로 맞춰준다
+- 각 x 의 표준편차를 구해서 나눠준다
+- PCA : rotate 해서 좀더 Y 를 구하기 쉬운형태로 바군다
+
+## Batch Normalization 
 
 
 
