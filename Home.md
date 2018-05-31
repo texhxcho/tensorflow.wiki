@@ -194,6 +194,10 @@ tar zxvf sk.tgz
 
 - Zero pad 기법 : 바깥쪽에 하나씩 만들어 사이즈를 유지하는 기법
   - 원래 이미지가 noise 하게 되는 단점이 있다
+- 1 X 1 Convolution : Width X Height 가 모두 1인 것
+  - 예) 56 X 56 X 64 인 경우 1 X 1 X 64 Filter 를 사용함
+
+
 
 
 
