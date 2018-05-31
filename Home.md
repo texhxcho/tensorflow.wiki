@@ -297,7 +297,14 @@ tar zxvf sk.tgz
 - PCA : rotate 해서 좀더 Y 를 구하기 쉬운형태로 바군다
 
 ## Batch Normalization 
+- hidden layer 도 Normalization 을 해주는 기법
+- feature 가 여러개인데, 각각의 Layer 는 layer 를 거치면서 각각의 feature 가 나온다고도 생각할수 있다
+- 일종의 regularization 이라고 해석할수도 있다
+- 평균으로 빼고 표준편차로 나눠줌
 
+
+## Supervised Pretraining
+- 
 
 
 
