@@ -310,9 +310,23 @@ tar zxvf sk.tgz
 - Network Architecture 를 쓰면서 Neural Network 가 성능이 좋아진것처럼 모델을 잘 만드는게 중요하다
 
 
-
-
-
+# Autoencoder
+- input 을 output 으로 바꾸는 방식 : 원래 입력한 값과 결과값이 같아지도록
+- encoder 와 decoder 로 구성되어 있음
+- 입력데이터에서 중요한 feature 를 뽑기위함임
+- Undercomplete Autoencoder : h 가 x 차원보다 작은것
+  - x 가 20개 feature 가 있으면 이걸 10개로 hidden layer(code) 를 만들고 다시 20개의 결과를 만들어내는 방식
+  * autoencoder 가 PCA 와 굉장히 유사하다
+- Overcomplete(Reqularized) Autoencoder : h가 x 차원보다 큰것
+  - 사실 차원 축소가 아닌데 다시 Reqularized 해서 sparse 해서 Undercomplete 효과가 나도록 하는 기법
+  - Sparse Autoencoder 
+  - Denoising Autoencoder : 노이즈를 제거하는 과정에서 feature 를 잘 뽑아낼수 있다는 취지
+    - 자기를 만든 점을 가장가까운 점으로 이동하려는 성격을 띈다
+  - Contractive Autoencoder
+    - x 가 조금 바뀌어도 hidden layer 가 크게 바뀌지 않게 noise 에 덜영향을 받도록
+- hidden Layer 의 Deep 하게 많이 만들면 성능이 좋아진다
+  - 그런데 쉽게 만들수 없으므로 hidden layer 를 하나씩 학습하면서 늘려나가는 방식을 많이 취한다
+  - 이렇게 하면 robust 하게 잘될수 있다
 
 
 
