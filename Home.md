@@ -188,6 +188,8 @@ tar zxvf sk.tgz
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:Max_pooling.png)
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:RoI_pooling_animated.gif)
 
+* ReLU : 불확실성을 제거해서 Decision Making 함, 작으면 0 으로하고 아니면 확 키워서 feature 를 뽑아낸다
+
 
 
 
