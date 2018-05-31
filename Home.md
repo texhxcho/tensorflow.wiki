@@ -184,7 +184,8 @@ tar zxvf sk.tgz
 ## CNN
 - Convolution Neural Network
 - 사실 Convolution 이 아니고 co-relation(관련성) 이다
-- filter 만들때 stretch 한다(뭉개버린다)
+- Fully Conneted Layer
+  - filter 만들때 stretch 한다(뭉개버린다)
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:Max_pooling.png)
 [CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:RoI_pooling_animated.gif)
 - Convolution Layer
@@ -196,7 +197,7 @@ tar zxvf sk.tgz
   - 원래 이미지가 noise 하게 되는 단점이 있다
 - 1 X 1 Convolution : Width X Height 가 모두 1인 것
   - 예) 56 X 56 X 64 인 경우 1 X 1 X 64 Filter 를 사용함
-
+- 
 
 
 
