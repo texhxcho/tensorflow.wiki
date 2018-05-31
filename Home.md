@@ -220,6 +220,14 @@ tar zxvf sk.tgz
   - deep 했을때 죽을때 문제인데(미분하면 0 이 되는 것)
   - 들어온 것에서 X 를 뺀것을 학습한답
 
+- 그외
+  - Network to Network
+  - Wide Residual Networks
+    - 152 Layer original -> 50 Layer wide 로 달성함
+  - ResNeXt
+  - FractalNet : Ultra-Deep
+  - DenseNet
+  - SqueezeNet : 열심해 training 해서 오세요 대신 하드웨어로 작게 만들어 드릴게요하는 하드웨어에서 처리
 
 
 
