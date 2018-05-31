@@ -179,10 +179,14 @@ tar zxvf sk.tgz
 - 처음부러 제대로 러닝하려면 수천만개의 데이터가 있어야 한다
 - 하지만 요즘은 transfer learing 으로 한다
 
-## 스탠포드의 231N 강좌 들어봐야 한다
+## Deep Learing 하면, 탠포드의 231N 강좌 들어봐야 한다
 
-
-
+## CNN
+- Convolution Neural Network
+- 사실 Convolution 이 아니고 co-relation(관련성) 이다
+- 
+[CNN](https://en.wikipedia.org/wiki/File:Max_pooling.png)
+[CNN](https://en.wikipedia.org/wiki/File:RoI_pooling_animated.gif)
 
 
 
