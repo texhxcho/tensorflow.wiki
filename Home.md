@@ -300,8 +300,7 @@ tar zxvf sk.tgz
 - hidden layer 도 Normalization 을 해주는 기법
 - feature 가 여러개인데, 각각의 Layer 는 layer 를 거치면서 각각의 feature 가 나온다고도 생각할수 있다
 - 일종의 regularization 이라고 해석할수도 있다
-- 평균으로 빼고 표준편차로 나눠줌
-
+- 평균으로 빼고 표준편차로 나눠주고 이 값을 감마 + 베타를 더한 값으로 출력한다
 
 ## Supervised Pretraining
 - 
