@@ -67,6 +67,10 @@ tar zxvf sk.tgz
 
 ## Deep Feed Forward Neural Network
 
+
+***
+1일차 오후 강의 시작
+
 ## TensorFlow
 - Data 단위 : tensor -> 다차원 배열
 - Computational Graph
@@ -175,11 +179,14 @@ tar zxvf sk.tgz
 - 데이터가 너무 적을때
 - ImageNet 에 굉장히 많은 데이터로 학습시킨후, 내가 가진 적은 데이터로 마지막 Layer 만 추가시키는 방식
 
+***
+2일차 오전 강의 시작
+
 ## 질문 Deep Learning 하려면?
 - 처음부러 제대로 러닝하려면 수천만개의 데이터가 있어야 한다
 - 하지만 요즘은 transfer learing 으로 한다
 
-## Deep Learing 하면, 탠포드의 231N 강좌 들어봐야 한다
+## Deep Learing 하면, 스탠포드의 231N 강좌 들어봐야 한다
 
 ## CNN
 - Convolution Neural Network
@@ -230,6 +237,11 @@ tar zxvf sk.tgz
   - SqueezeNet : 열심해 training 해서 오세요 대신 하드웨어로 작게 만들어 드릴게요하는 하드웨어에서 처리
 
 
+***
+2일차 오후 강의 시작
+## optimization
+- 최적의 Weight 를 찾는 방법
+- 일반적인 경우와 머신러닝의 최적화는 약간 다르다 : cost function minimize 가 다가 아니다
 
 
 
