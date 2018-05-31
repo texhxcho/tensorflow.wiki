@@ -188,7 +188,7 @@ tar zxvf sk.tgz
 
 ## Deep Learing 하면, 스탠포드의 231N 강좌 들어봐야 한다
 
-## CNN
+# CNN
 - Convolution Neural Network
 - 사실 Convolution 이 아니고 co-relation(관련성) 이다
 - Fully Conneted Layer
@@ -239,23 +239,23 @@ tar zxvf sk.tgz
 
 ***
 2일차 오후 강의 시작
-## optimization
+# optimization
 - 최적의 Weight 를 찾는 방법
 - 일반적인 경우와 머신러닝의 최적화는 약간 다르다 : cost function minimize 가 다가 아니다
 - loss function 이 미분 불가능한 경우가 있을수 있으므로
 
-### local minimization
+## local minimization
 - 주변에서 제일 작은 loss 값을 local minimun 이라고 한다
 - global minimun 을 찾는다는 보장이 없다
 
-### optimization 기법
+## optimization 기법
 - gradient decent 기본개념
   - x` 가 양수이면 x를 감소시키고
   - x` 가 음수이면 x를 증가시켜 기울기를 감소시킨다
 
 ## Algorithms for Optimization
 
-### Stochastic Gradient Decent
+## Stochastic Gradient Decent
 - 일반적인 Gradient Decent 에서 임의의 몇개만 추려서 Weight 를 업데이트 한다
 - 덜 정확하다는 단점이 있지만 성능이 좋아서 최종적으로 결과에 더 빨리 수렴하게 된다
 - θ <- θ - εg
@@ -264,23 +264,23 @@ tar zxvf sk.tgz
 - 그리고 Saddle point(미분값이 0 이므로) 에서 멈추는 단점이 있다.
 * Saddle point : min 도 아니고 max 도 아닌 점
 
-### SGD + Momentum(가속도:움직이던 속도)
+## SGD + Momentum(가속도:움직이던 속도)
 - Saddle point 와 Local Minima 를 피하기 위해서 사용됨
 
-### Nesterov Momentum
+## Nesterov Momentum
 - Velocity
 
-### AdaGrad
+## AdaGrad
 - Learning rate 를 미분하면서 이동하는데, 이 값이 작아지면 Learning rate 도 낮추자는 아이디어
 
-### RMSProp
+## RMSProp
 - 현재의 Weight 에 .. ?????
 
-### Adam
+## Adam
 - Momentum + AdaGrad 합친것
 - 일반적으로 잘된다
 
-### Learning Rate
+## Learning Rate
 - 너무 작다면, 시간이 지날수록 천천히 W 를 수렴하게되고
 - 너무 크면, 결과가 잘못 나올수 도 있다
 - 휴리스틱(자주사용되는..)
