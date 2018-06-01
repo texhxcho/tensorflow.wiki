@@ -328,8 +328,14 @@ tar zxvf sk.tgz
   - 그런데 쉽게 만들수 없으므로 hidden layer 를 하나씩 학습하면서 늘려나가는 방식을 많이 취한다
   - 이렇게 하면 robust 하게 잘될수 있다
 
+***
+3일차 오전 강의 시작
 
-
+# RNN
+- Sequential data, 길이가 무한한 데이터도 처리가 가능함
+- h = w * x
+![RNN](http://www.wildml.com/wp-content/uploads/2015/09/rnn.jpg)
+- 예를 들어 음성이 들어오면 지금까지 들은 단어가 hidden state 에 존재하는 방식
 
 
 
@@ -342,3 +348,4 @@ tar zxvf sk.tgz
 - sigmoid
 - rectifier(ReLU)
 - Pool
+- RNN : http://aikorea.org/blog/rnn-tutorial-1/
