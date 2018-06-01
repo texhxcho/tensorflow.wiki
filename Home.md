@@ -413,6 +413,8 @@ tar zxvf sk.tgz
     - determinstic approximation(Variation Inference) : 예를 들어 가우시안
 - 이걸 왜 먼저 설명하냐? Generative Models 이 생각보다 엉성해서
 - Probabiliy Approach 다
+- distributed data
+- sounds good : 사기로 빠지기 쉽다
 
 
 
