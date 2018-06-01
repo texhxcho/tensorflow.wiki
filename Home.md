@@ -411,6 +411,9 @@ tar zxvf sk.tgz
   - approximation
     - stockastic(monte carle sampling)
     - determinstic approximation(Variation Inference) : 예를 들어 가우시안
+- 이걸 왜 먼저 설명하냐? Generative Models 이 생각보다 엉성해서
+- Probabiliy Approach 다
+
 
 
 
@@ -429,5 +432,7 @@ tar zxvf sk.tgz
   - rectify : 잘못된 것을 바로 잡다
 - Pool
 - RNN : http://aikorea.org/blog/rnn-tutorial-1/
+- covariance
 - tanh : https://ko.wikipedia.org/wiki/쌍곡선함수
 * http://newsight.tistory.com/68
+
