@@ -379,8 +379,8 @@ tar zxvf sk.tgz
 
 ## LSTM
 - 거의 이게 default 다
-* tanh 는 -1 ~ 1 사이
-
+- tanh 는 -1 ~ 1 사이
+- sigmoid 는 0 ~ 1 사이
 
 
 
