@@ -417,7 +417,7 @@ tar zxvf sk.tgz
 - sounds good : 사기로 빠지기 쉽다
 - generated model 은 auto encoder 와 반대로 decoder 에 관심이 있는 것이다
 - 히든레이어를 만들면 지가 알아서 y 를 만들어내지 않느냐 : 이것에 촛점이 있는 것이다
-
+- autoencorder 는 아니다, autoencoder 의 구조만 가지고 decorder 만 사용한다.
 
 
 
