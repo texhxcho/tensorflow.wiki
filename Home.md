@@ -402,7 +402,8 @@ tar zxvf sk.tgz
 - activation function : 활성함수라고도 하며, 일반적으로 학습시키는 함수 f 를 가르킴
 - covariance
 - sigmoid
-- rectifier(ReLU)
+- ReLU : Rectified 
+  - rectify : 잘못된 것을 바로 잡다
 - Pool
 - RNN : http://aikorea.org/blog/rnn-tutorial-1/
 - tanh : https://ko.wikipedia.org/wiki/쌍곡선함수
