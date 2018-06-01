@@ -336,6 +336,13 @@ tar zxvf sk.tgz
 - h = w * x
 ![RNN](http://www.wildml.com/wp-content/uploads/2015/09/rnn.jpg)
 - 예를 들어 음성이 들어오면 지금까지 들은 단어가 hidden state 에 존재하는 방식
+- RNN 에서 loss 는 각각 나온 loss 를 다 합해주는 식으로 loss 를 구한다
+- 
+
+
+
+
+
 
 
 
@@ -349,3 +356,4 @@ tar zxvf sk.tgz
 - rectifier(ReLU)
 - Pool
 - RNN : http://aikorea.org/blog/rnn-tutorial-1/
+- tanh : https://ko.wikipedia.org/wiki/쌍곡선함수
