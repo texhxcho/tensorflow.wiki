@@ -420,6 +420,7 @@ tar zxvf sk.tgz
 - autoencorder 는 아니다, autoencoder 의 구조만 가지고 decorder 만 사용한다.
 - interactable 하다
 - tractable 하니깐 maximize 할수 있다
+- VA, GAN
 
 
 
