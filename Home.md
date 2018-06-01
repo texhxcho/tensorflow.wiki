@@ -193,8 +193,8 @@ tar zxvf sk.tgz
 - 사실 Convolution 이 아니고 co-relation(관련성) 이다
 - Fully Conneted Layer
   - filter 만들때 stretch 한다(뭉개버린다)
-[CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:Max_pooling.png)
-[CNN](https://en.wikipedia.org/wiki/Convolutional_neural_network#/media/File:RoI_pooling_animated.gif)
+[CNN](https://upload.wikimedia.org/wikipedia/commons/e/e9/Max_pooling.png)
+[CNN](https://upload.wikimedia.org/wikipedia/commons/d/dc/RoI_pooling_animated.gif)
 - Convolution Layer
   - Width X Height X Depth (RGB 라 보통 3을 사용)
 
