@@ -381,11 +381,15 @@ tar zxvf sk.tgz
 - 거의 이게 default 다
 - tanh 는 -1 ~ 1 사이
 - sigmoid 는 0 ~ 1 사이
+- i f o g
+  - i : input gate
+  - f : forge gate
+  - o : ouput gate
+  - g : gate gate
 
-
-
-
-
+## Gradient Clipping
+- gradient 가 급증하는 것을 적당히 줄도록 바꿔줌
+- L2 norm 을 조정해서 gradient 를 적당하게 낮추도록 바꿔줌
 
 
 
