@@ -393,6 +393,29 @@ tar zxvf sk.tgz
 
 
 
+***
+3일차 오후 강의 시작
+
+# Generative Models
+
+## Probability Model
+- P(x,z)
+- 예) 음성인식  word sequence 로 바꾸는 것
+  x 는 어쿠스틱 음성, z 는 text
+- sum rule : 둘중에 하나를 나타내거나 없애거나 함
+  - P(x) = 
+- product
+  - P(x,z) = P(x|z)P(z) = P(z|x)P(x)
+  - Baye's Theory
+  - P(z|x) 를 구하는게 art 다
+  - approximation
+    - stockastic(monte carle sampling)
+    - determinstic approximation(Variation Inference) : 예를 들어 가우시안
+
+
+
+
+
 
 
 
