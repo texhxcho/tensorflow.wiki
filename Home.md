@@ -422,8 +422,12 @@ tar zxvf sk.tgz
 - tractable 하니깐 maximize 할수 있다
 - VA, GAN
 
-
-
+## GAN
+- game theoretic approach
+- Two player
+  - Generator Network
+  - Discriminator Network
+- random noise : 내가 먹어보지 못한것
 
 
 
