@@ -337,7 +337,52 @@ tar zxvf sk.tgz
 ![RNN](http://www.wildml.com/wp-content/uploads/2015/09/rnn.jpg)
 - 예를 들어 음성이 들어오면 지금까지 들은 단어가 hidden state 에 존재하는 방식
 - RNN 에서 loss 는 각각 나온 loss 를 다 합해주는 식으로 loss 를 구한다
-- 
+- ht : hidden state 인데 이때 
+
+## Teacher Forcing
+- hidden state 가 다시 input 으로 넘어가는게 일반적인데 output 이 hidden state 의 input 으로 입력되서 학습을 빨라지게 하는 경우도 있다
+- 병렬로 처리가 가능하다는 장점이 있다
+
+## Bidirectional RNN
+- 뒤의 단어를 들어야 해당 의미를 잘번역할 수 있는 경우가 있다
+- 뒷부분을 알면 정확하게 이해할수 있는 경우 사용
+- 원래 RNN 은 이전 단어를 바라보게 되어 있는데, 이경우 뒤의 단어의 state 를 넘기는 경우가 bidirectional RNN 이다(reverse, backword)
+- 번역, 필기인식 등
+
+## Sequence to Sequence
+- 마지막 hidden state 가 context 가 된다
+
+## Application
+### Image Captioning
+- CNN 의 결과를 RNN 의 hidden Layer 입력값을 활용
+
+## Long term dependencies
+- h^t 에서 t 가 너무 커지게 되면 metrics 자체가 불안해질수 있다
+- 값이 너무커지거나 작어지게 되면 문제가 된다
+  - vanishing or exploding gradient problem
+  - 이문제로 LSTM 이 나오게 됨
+
+### Strategies for Long term dependencies(해결방안)
+#### skip connection
+- 건너뛰면 완화가 된다
+
+#### Leaky Units
+- 내가 가진 값이랑 새로 들어온 값을 조절해 주는 방식
+- 즉 이전 state 를 계속 유지하거나 새로 들어온 state 의 비중을 높이거나 하는 방식이다
+
+#### Removing Connections
+- 연결을 일부러 끊고 긴것으로 대체하는 것, 즉 체이닝을 감소시킴
+
+#### Gated RNNs
+- 위의 녀셕들을 역어 놓은 것
+- state 를 계속 유지할 것인지 버릴것인지를 잘 관리하자 라는 컨셉
+
+## LSTM
+- 거의 이게 default 다
+* tanh 는 -1 ~ 1 사이
+
+
+
 
 
 
