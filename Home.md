@@ -406,3 +406,4 @@ tar zxvf sk.tgz
 - Pool
 - RNN : http://aikorea.org/blog/rnn-tutorial-1/
 - tanh : https://ko.wikipedia.org/wiki/쌍곡선함수
+* http://newsight.tistory.com/68
