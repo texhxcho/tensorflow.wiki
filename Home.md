@@ -429,7 +429,9 @@ tar zxvf sk.tgz
   - Discriminator Network
 - random noise : 내가 먹어보지 못한것
 
-
+## 실습파일
+http://data.snu.ac.kr/class/cnn2.zip
+http://data.snu.ac.kr/class/RNN.zip
 
 
 
